@@ -1,0 +1,1 @@
+var e=/[A-Z]/g,t=/^ms-/,n={};function r(e){return`-`+e.toLowerCase()}function i(i){if(n.hasOwnProperty(i))return n[i];var a=i.replace(e,r);return n[i]=t.test(a)?`-`+a:a}var a=i;export{a as t};
